@@ -1,6 +1,6 @@
 # Barbershop Időpontfoglaló Rendszer
 
-Ez a projekt egy fodrászatnek a foglalási rendszerét mutatja be.
+Ez a projekt egy fodrászatnek a foglalási rendszerét mutatja be. Foglalási statisztikai megjelenítéssel (foglalások per időpont), adatbázis ürítése tesztelés céljából és adatbázis listázása.
 
 ## Architektúra
 A projekt moduláris felépítésű, külön választva a logikai rétegeket:
